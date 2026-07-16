@@ -1,0 +1,24 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.python-version.local
+
+# Large artefacts — attach to the GitHub Release / Zenodo, not git
+models/*.pt
+models/*.pth
+data/*.hdf5
+data/*.h5
+data/*.csv
+data/*.tsv
+
+# Local scratch / OS
+.DS_Store
+*.log
+outputs_local/
+
+# Keep: paper/ (manuscript + figures), src/, notebook, metadata
+!paper/figures/*.pdf
+
+# Regeneratable script outputs (paper figures are in paper/figures/)
+PDF/*.pdf

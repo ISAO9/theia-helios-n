@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "THEIA / HELIOS-N: timing-safe, label-free denoising of three-component seismograms"
+authors:
+  - family-names: Kurosawa
+    given-names: Isao
+    affiliation: "IVXA, Japan"
+version: "1.0.0"
+date-released: 2026-07-16
+license: MIT
+doi: 10.5281/zenodo.XXXXXXX   # replace with the Zenodo DOI after minting
+url: "https://github.com/ISAO9/theia-helios-n"
