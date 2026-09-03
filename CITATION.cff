@@ -5,8 +5,9 @@ authors:
   - family-names: Kurosawa
     given-names: Isao
     affiliation: "IVXA, Japan"
+    orcid: "https://orcid.org/0009-0004-7393-8400"
 version: "1.0.0"
 date-released: 2026-07-16
 license: MIT
-doi: 10.5281/zenodo.XXXXXXX   # replace with the Zenodo DOI after minting
+doi: 10.5281/zenodo.21397829
 url: "https://github.com/ISAO9/theia-helios-n"

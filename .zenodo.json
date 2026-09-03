@@ -2,9 +2,31 @@
   "title": "THEIA / HELIOS-N: timing-safe, label-free denoising of three-component seismograms",
   "description": "Code, reproduction notebook and figures for a label-free Noise2Noise three-component seismic denoiser (HELIOS-N), with a timing-bias diagnostic, ablations, and downstream detection evaluation.",
   "creators": [
-    { "name": "Kurosawa, Isao", "affiliation": "IVXA, Japan" }
+    {
+      "name": "Kurosawa, Isao",
+      "affiliation": "IVXA, Japan",
+      "orcid": "0009-0004-7393-8400"
+    }
   ],
-  "license": { "id": "MIT" },
+  "license": {
+    "id": "MIT"
+  },
   "upload_type": "software",
-  "keywords": ["seismology", "denoising", "self-supervised", "Noise2Noise", "three-component", "STEAD", "earthquake detection"]
+  "keywords": [
+    "seismology",
+    "denoising",
+    "self-supervised",
+    "Noise2Noise",
+    "three-component",
+    "STEAD",
+    "earthquake detection"
+  ],
+  "doi": "10.5281/zenodo.21397829",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ISAO9/theia-helios-n",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
 }

@@ -22,3 +22,4 @@ outputs_local/
 
 # Regeneratable script outputs (paper figures are in paper/figures/)
 PDF/*.pdf
+paper/

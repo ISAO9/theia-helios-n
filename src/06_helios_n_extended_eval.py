@@ -166,10 +166,15 @@ def main():
         ax.fill_between(centers, ls2, hs2, color="#9AA3AE", alpha=0.18)
     ax.axhline(0, color="#16202E", lw=0.6)
     ax.set_xlim(lo_e - 1, hi_e + 1)
+    # robust y-limits: frame the curves, not scatter outliers
+    ys = [v for v in list(ls) + list(hs) if np.isfinite(v)]
+    if g_sup is not None:
+        ys += [v for v in list(ls2) + list(hs2) if np.isfinite(v)]
+    ax.set_ylim(min(ys) - 3, max(ys) + 3)
     ax.set_xlabel("Input SNR (dB)", fontsize=10)
     ax.set_ylabel("SNR gain (dB)", fontsize=10)
     ax.set_title("Continuous SNR-gain dependence (95% bootstrap CI)", fontsize=11)
-    ax.legend(loc="upper right", fontsize=9, frameon=False)
+    ax.legend(loc="lower left", fontsize=9, frameon=False)
     fig.tight_layout()
     out1 = PDF_DIR / "06_helios_n_snr_curve.pdf"
     fig.savefig(out1, facecolor=WHITE); plt.close(fig)
@@ -200,8 +205,10 @@ def main():
     x = np.arange(len(names))
     yerr = [np.array(gm) - np.array(glo), np.array(ghi) - np.array(gm)]
     ax.bar(x, gm, yerr=yerr, capsize=4, color="#B5377A", edgecolor="white")
-    for xi, g, c in zip(x, gm, cnt):
-        ax.text(xi, g + 0.15, f"{g:.1f}\n(n={c})", ha="center", va="bottom", fontsize=8)
+    for xi, g, hi_v, c in zip(x, gm, ghi, cnt):
+        ax.text(xi, hi_v + 0.25, f"{g:.1f} dB\n(n={c})", ha="center",
+                va="bottom", fontsize=9.5)
+    ax.set_ylim(0, max(ghi) + 2.4)
     ax.set_xticks(x); ax.set_xticklabels(names, fontsize=9)
     ax.set_ylabel("N2N median SNR gain (dB, 95% CI)", fontsize=10)
     ax.set_title("N2N gain by noise spectral character", fontsize=11)

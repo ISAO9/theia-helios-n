@@ -1010,7 +1010,9 @@ def fig_snr_gain(cfg, m_self, m_sup, ds, win, device, n=64,
               frameon=False)
     fig.tight_layout(rect=[0, 0, 0.74, 1])
     out = PDF_DIR / f"03_helios_n_snr_gain_{cfg.ssl_mode}.pdf"
-    fig.savefig(out, facecolor=WHITE); plt.close(fig)
+    # bbox_inches="tight" so the centred title and margin legend are never clipped
+    fig.savefig(out, facecolor=WHITE, bbox_inches="tight", pad_inches=0.15)
+    plt.close(fig)
     summ = {
         "n_eval": n_eval, "n_excluded_purenoise": n_excl,
         "selfsup_gain_mean_db": S_self["mean"],
