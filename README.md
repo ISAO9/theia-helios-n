@@ -120,7 +120,7 @@ CUDA GPU (e.g. Colab A100).
 The label-free training uses Noise2Noise (Lehtinen et al., 2018; DAS-N2N, Lapins
 et al., 2024). The blind-masking ablations follow Noise2Self (Batson & Royer,
 2019) and jDAS (van den Ende et al., 2023). STEAD is from Mousavi et al. (2019).
-See `paper/` and `REFERENCES.md` for the full bibliography.
+See `REFERENCES.md` for the full bibliography.
 
 ---
 
