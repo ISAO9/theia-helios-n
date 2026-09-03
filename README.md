@@ -128,7 +128,7 @@ See `REFERENCES.md` for the full bibliography.
 
 If you use this code, please cite the archived release:
 
-> Kurosawa, I. (2026). *THEIA / HELIOS-N: timing-safe, label-free denoising of three-component seismograms* (v1.0.1). Zenodo. https://doi.org/10.5281/zenodo.21397829
+> Kurosawa, I. (2026). *THEIA / HELIOS-N: timing-safe, label-free denoising of three-component seismograms* (v1.0.1). Zenodo. https://doi.org/10.5281/zenodo.21397828
 
 
 
