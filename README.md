@@ -6,8 +6,7 @@ IVXA, Japan.
 This repository contains **HELIOS-N**, a self-supervised (Noise2Noise)
 three-component (3C) seismic denoiser, together with a supervised baseline, two
 self-supervised ablations, an arrival-timing-bias diagnostic, and a downstream
-detection experiment. It reproduces the results and figures of the accompanying
-manuscript (`paper/`). HELIOS-N is designed as a **detection / weak-event
+detection experiment. It reproduces the results and figures of the accompanying manuscript. HELIOS-N is designed as a **detection / weak-event
 front-end**: it improves the signal-to-noise ratio and weak-event detection
 without a clean training target, while preserving arrival timing.
 
@@ -129,10 +128,9 @@ See `paper/` and `REFERENCES.md` for the full bibliography.
 
 If you use this code, please cite the archived release:
 
-> Kurosawa, I. (2026). *THEIA / HELIOS-N: timing-safe, label-free denoising of three-component seismograms* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.21397829
+> Kurosawa, I. (2026). *THEIA / HELIOS-N: timing-safe, label-free denoising of three-component seismograms* (v1.0.1). Zenodo. https://doi.org/10.5281/zenodo.21397829
 
-(Replace the DOI once minted; see `docs/RELEASE_AND_DOI.md`.) The accompanying
-manuscript is in `paper/`.
+
 
 ## Data
 
@@ -145,8 +143,7 @@ the git tree.
 ## License
 
 MIT License — Copyright (c) 2026 Isao Kurosawa (IVXA, Japan). See `LICENSE`.
-The manuscript and figures in `paper/` accompany the software under the same
-release.
+
 
 ## Author
 
